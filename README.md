@@ -1,60 +1,34 @@
-# Hi there, I'm Kuldeep Kumar 👋
+# Hi, I'm Kuldeep Kumar 👋
 
-![Profile Views](https://komarev.com/ghpvc/?username=Kuldeepcoder2006&color=blue)
+B.Tech CSE student (2027) at ABES Engineering College, Ghaziabad. I like understanding what happens underneath the frameworks: sockets, schedulers, and backend internals. GATE 2026 qualified (CS/IT).
 
-Welcome to my GitHub profile! I am currently pursuing my Bachelor of Technology in Computer Science and Engineering (B.Tech CSE) from ABES Engineering College. Here’s a little more about me:
+## What I'm working on
 
-## About Me
+- 🧠 **[IOB-AS](https://github.com/Kuldeepcoder2006/iob-as-scheduler)**: a Linux CPU scheduler (sched_ext/BPF) for mixed CPU + I/O workloads, with a formal model, a discrete-event simulator, and an IEEE-format paper **[status: in progress / under review]**
+- 🌐 **[tcp-chat-server-cpp](https://github.com/Kuldeepcoder2006/tcp-chat-server-cpp)**: multi-threaded chat server on raw POSIX sockets with a custom length-prefixed protocol
+- 🎵 **[SpotifyLLD](https://github.com/Kuldeepcoder2006/SpotifyLLD)**: low-level design of a music streaming backend in C++ (GoF patterns, SOLID)
+- 🔐 **REST API User Management System**: C++ (Drogon) backend with JWT auth, RBAC, async MySQL **[add repo link]**
 
-- 🌱 **Learning:** I am passionate about software development, data science, and artificial intelligence. I am always eager to learn new technologies and improve my coding skills.
-- 🎓 **Education:** Currently, I am an undergraduate student at ABES Engineering College, pursuing a B.Tech in Computer Science and Engineering.
-- 👯 **Collaboration:** I am open to collaborating on interesting projects, contributing to open source, and learning from the community.
-- 💼 **Career Interests:** I am interested in exploring opportunities in software development, data science, and AI-related fields.
+## Tech
 
-## GitHub Stats
-
-![Kuldeep's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kuldeepcoder2006&show_icons=true&theme=radical)
-
-## Languages and Tools
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/-GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## Connect with Me
+**Core CS:** DSA (400+ problems), Operating Systems, Computer Networks, DBMS, LLD
 
-- [LinkedIn](https://www.linkedin.com/in/kuldeepkumarabes) 
-- [Email](kumarkuldeep65281@gmail.com)
+## Open to
 
-## Projects
+SDE roles and internships in C++ / backend / systems. Happy to collaborate on open source.
 
-### Project 1
-E-Commerce Website
+## Connect
 
-### Project 2
-Gym Website
-
-### Project 3
-Portfolio
-
----
-
-Feel free to modify the sections and add more details about your projects, skills, and anything else you’d like to highlight. Let me know if you need any further assistance! Happy coding!
-
- 
-<div style='display:flex; align-items:center; gap: 10px;' align='center'><a href="https://gssoc.girlscript.tech/leaderboard">
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/Postman%20White.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="100px" height="100px" /></a>
-</div>
-
-
-<!---
-Kuldeepcoder2006/Kuldeepcoder2006 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aimlkuldeepkumarr)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarkuldeep65281@gmail.com)
