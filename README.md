@@ -4,7 +4,7 @@ B.Tech CSE student (2027) at ABES Engineering College, Ghaziabad. I like underst
 
 ## What I'm working on
 
-- 🧠 **[IOB-AS](https://github.com/Kuldeepcoder2006/iob-as-scheduler)**: a Linux CPU scheduler (sched_ext/BPF) for mixed CPU + I/O workloads, with a formal model, a discrete-event simulator, and an IEEE-format paper **[status: in progress / under review]**
+- 🧠 **[IOB-AS](https://github.com/Kuldeepcoder2006/iob-as-scheduler)**: a Linux CPU scheduler (sched_ext/BPF) for mixed CPU + I/O workloads, with a formal model, a discrete-event simulator, and a paper draft in IEEE format (still in progress)
 - 🌐 **[tcp-chat-server-cpp](https://github.com/Kuldeepcoder2006/tcp-chat-server-cpp)**: multi-threaded chat server on raw POSIX sockets with a custom length-prefixed protocol
 - 🎵 **[SpotifyLLD](https://github.com/Kuldeepcoder2006/SpotifyLLD)**: low-level design of a music streaming backend in C++ (GoF patterns, SOLID)
 - 🔐 **REST API User Management System**: C++ (Drogon) backend with JWT auth, RBAC, async MySQL **[add repo link]**
@@ -22,7 +22,7 @@ B.Tech CSE student (2027) at ABES Engineering College, Ghaziabad. I like underst
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-**Core CS:** DSA (400+ problems), Operating Systems, Computer Networks, DBMS, LLD
+**Core CS:** DSA (450+ problems), Operating Systems, Computer Networks, DBMS, LLD
 
 ## Open to
 
